@@ -1,0 +1,1 @@
+"""SatRescue backend package."""
